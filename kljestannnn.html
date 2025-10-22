@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prvi srpski ustanak</title>
+    <style>
+        /* === OSNOVNI STIL === */
+        body {
+            font-family: "Segoe UI", Arial, sans-serif;
+            background-color: #f5f6fa;
+            margin: 0;
+            color: #222;
+        }
+
+        /* Gornji banner sa zastavom */
+        header {
+            background: linear-gradient(90deg, #c62828 33%, #0d47a1 33%, #0d47a1 66%, #f9f9f9 66%);
+            color: #111;
+            padding: 30px 10px;
+            text-align: center;
+            border-bottom: 4px solid #c62828;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.4em;
+            color: #fff;
+            text-shadow: 2px 2px 8px rgba(0,0,0,0.3);
+        }
+
+        header p {
+            font-style: italic;
+            color: #f5f5f5;
+        }
+
+        /* Navigacija levo */
+        nav {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 240px;
+            height: 100%;
+            background-color: #1a237e;
+            color: white;
+            padding: 30px 20px;
+            box-shadow: 3px 0 10px rgba(0,0,0,0.3);
+            overflow-y: auto;
+        }
+
+        nav h3 {
+            text-align: center;
+            margin-bottom: 15px;
+            color: #ffeb3b;
+        }
+
+        nav a {
+            display: block;
+            color: #bbdefb;
+            text-decoration: none;
+            margin: 8px 0;
+            transition: all 0.3s;
+        }
+
+        nav a:hover {
+            color: #fff;
+            background-color: rgba(255,255,255,0.1);
+            padding-left: 5px;
+        }
+
+        /* Glavni deo */
+        main {
+            margin-left: 260px;
+            padding: 20px 40px;
+            max-width: 1000px;
+        }
+
+        h2 {
+            color: #1a237e;
+            border-bottom: 3px solid #283593;
+            padding-bottom: 5px;
+            margin-top: 40px;
+        }
+
+        p {
+            line-height: 1.6;
+            font-size: 1.05em;
+            text-align: justify;
+        }
+
+        img {
+            max-width: 100%;
+            border-radius: 10px;
+            margin: 15px 0;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+            transition: transform 0.3s;
+        }
+
+        img:hover {
+            transform: scale(1.03);
+        }
+
+        .infobox {
+            float: right;
+            width: 280px;
+            border: 2px solid #283593;
+            background-color: #e8eaf6;
+            border-radius: 8px;
+            margin: 0 0 15px 20px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+        }
+
+        .infobox th, .infobox td {
+            padding: 8px;
+            border-bottom: 1px solid #ccc;
+        }
+
+        /* Galerija */
+        .galerija {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .galerija img {
+            width: calc(33% - 10px);
+        }
+
+        /* Footer */
+        footer {
+            background-color: #1a237e;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 40px;
+        }
+
+        .autor {
+            background-color: #283593;
+            color: #ffeb3b;
+            text-align: center;
+            padding: 10px;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+
+        /* Responsive */
+        @media (max-width: 800px) {
+            nav {
+                position: static;
+                width: 100%;
+                height: auto;
+            }
+            main {
+                margin: 0;
+                padding: 10px;
+            }
+            .infobox {
+                float: none;
+                margin: 0 auto;
+            }
+            .galerija img {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <h3>Sadržaj</h3>
+        <a href="#uvod">Uvod</a>
+        <a href="#pozadina">Pozadina</a>
+        <a href="#izbijanje">Izbijanje ustanka</a>
+        <a href="#tok">Tok ustanka</a>
+        <a href="#bitke">Najznačajnije bitke</a>
+        <a href="#vodje">Vođe ustanka</a>
+        <a href="#znacaj">Značaj</a>
+        <a href="#nasledje">Nasleđe</a>
+    </nav>
+
+    <header>
+        <h1>Prvi srpski ustanak</h1>
+        <p>1804 — 1813 • Početak borbe za slobodu Srbije</p>
+    </header>
+
+    <main>
+        <section id="uvod">
+            <div class="infobox">
+                <table>
+                    <tr><th colspan="2" style="text-align:center;">Prvi srpski ustanak</th></tr>
+                    <tr><td colspan="2"><img src="slike/misar.jpg" alt="Bitka na Mišaru"></td></tr>
+                    <tr><th>Trajanje</th><td>1804 — 1813</td></tr>
+                    <tr><th>Vođa</th><td>Đorđe Petrović – Karađorđe</td></tr>
+                    <tr><th>Rezultat</th><td>Privremeni neuspeh, ali početak oslobođenja</td></tr>
+                </table>
+            </div>
+            <h2>Uvod</h2>
+            <p><b>Prvi srpski ustanak</b> bio je oružani otpor Srba protiv Osmanskog carstva. Započeo je 1804. godine i trajao do 1813. godine. To je bio prvi nacionalni ustanak u jugoistočnoj Evropi i temelj za stvaranje moderne Srbije.</p>
+            <img src="slike/karadjordje.jpg" alt="Karađorđe Petrović">
+        </section>
+
+        <section id="pozadina">
+            <h2>Pozadina</h2>
+            <p>Krajem 18. veka Beogradski pašaluk bio je u haotičnom stanju. Dahije, pobunjeni janjičari, preuzele su vlast, ukinule srpske povlastice i uvele strahovladu. Povod za ustanak bila je <b>Seča knezova</b> u januaru 1804. godine, kada su ubijeni najugledniji srpski knezovi.</p>
+            <img src="slike/seca.jpg" alt="Seča knezova">
+        </section>
+
+        <section id="bitke">
+            <h2>Najznačajnije bitke</h2>
+            <div class="galerija">
+                <img src="slike/misar.jpg" alt="Bitka na Mišaru">
+                <img src="slike/orasac.jpg" alt="Zbor u Orašcu">
+                <img src="slike/sindjelic.jpg" alt="Stevan Sinđelić">
+            </div>
+        </section>
+
+        <section id="vodje">
+            <h2>Vođe ustanka</h2>
+            <ul>
+                <li>Đorđe Petrović — Karađorđe</li>
+                <li>Prota Mateja Nenadović</li>
+                <li>Stanoje Glavaš</li>
+                <li>Stevan Sinđelić</li>
+                <li>Tanasije Rajić</li>
+            </ul>
+        </section>
+
+        <section id="znacaj">
+            <h2>Značaj ustanka</h2>
+            <p>Ustanak je označio početak obnove srpske državnosti. Iako je bio ugušen 1813. godine, probudio je nacionalnu svest i inspirisao Drugi srpski ustanak 1815. godine. Prvi srpski ustanak postao je simbol borbe za slobodu, čast i nezavisnost.</p>
+        </section>
+
+        <section id="nasledje">
+            <h2>Nasleđe</h2>
+            <p>Danas se događaji iz 1804. obeležavaju kao ključni trenutak srpske istorije. U Orašcu postoji spomen-kompleks posvećen Karađorđu i ustanicima, a njihova borba ostala je deo identiteta i kulture srpskog naroda.</p>
+            <img src="slike/orasac.jpg" alt="Spomen kompleks Orašac">
+        </section>
+    </main>
+
+    <div class="autor">
+        Radio: Ognjen Klještan
+    </div>
+
+    <footer>
+        © 2025 Edukativni projekat — Prvi srpski ustanak
+    </footer>
+
+</body>
+</html>
